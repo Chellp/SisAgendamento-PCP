@@ -1,0 +1,367 @@
+{
+  "lista": [
+    {
+      "idChegada": 1,
+      "dados": {
+        "paciente": {
+          "id": 23,
+          "cpf": "11688496912",
+          "nome": "KARLA KIRCHHOFF AGUIAR",
+          "dt_nasc": "2000-08-08",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 33,
+          "dt_criacao": null,
+          "data": "2025-09-10",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 32,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 32,
+          "boletim_ocorrencia": "ddd",
+          "status": "PENDENTE",
+          "obs": "444",
+          "dt_atendimento": null,
+          "id_paciente": 23,
+          "tipoExame": 1
+        }
+      }
+    },
+    {
+      "idChegada": 1,
+      "dados": {
+        "paciente": {
+          "id": 23,
+          "cpf": "11688496912",
+          "nome": "KARLA KIRCHHOFF AGUIAR",
+          "dt_nasc": "2000-08-08",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 33,
+          "dt_criacao": null,
+          "data": "2025-09-10",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 32,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 32,
+          "boletim_ocorrencia": "ddd",
+          "status": "PENDENTE",
+          "obs": "444",
+          "dt_atendimento": null,
+          "id_paciente": 23,
+          "tipoExame": 1
+        }
+      }
+    },
+    {
+      "idChegada": 1,
+      "dados": {
+        "paciente": {
+          "id": 23,
+          "cpf": "11688496912",
+          "nome": "KARLA KIRCHHOFF AGUIAR",
+          "dt_nasc": "2000-08-08",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 33,
+          "dt_criacao": null,
+          "data": "2025-09-10",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 32,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 32,
+          "boletim_ocorrencia": "ddd",
+          "status": "PENDENTE",
+          "obs": "444",
+          "dt_atendimento": null,
+          "id_paciente": 23,
+          "tipoExame": 1
+        }
+      }
+    },
+    {
+      "idChegada": 4,
+      "dados": {
+        "paciente": {
+          "id": 23,
+          "cpf": "11688496912",
+          "nome": "KARLA KIRCHHOFF AGUIAR",
+          "dt_nasc": "2000-08-08",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 33,
+          "dt_criacao": null,
+          "data": "2025-09-10",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 32,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 32,
+          "boletim_ocorrencia": "ddd",
+          "status": "PENDENTE",
+          "obs": "444",
+          "dt_atendimento": null,
+          "id_paciente": 23,
+          "tipoExame": 1
+        }
+      }
+    },
+    {
+      "idChegada": 5,
+      "dados": {
+        "paciente": {
+          "id": 23,
+          "cpf": "11688496912",
+          "nome": "KARLA KIRCHHOFF AGUIAR",
+          "dt_nasc": "2000-08-08",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 33,
+          "dt_criacao": null,
+          "data": "2025-09-10",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 32,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 32,
+          "boletim_ocorrencia": "ddd",
+          "status": "PENDENTE",
+          "obs": "444",
+          "dt_atendimento": null,
+          "id_paciente": 23,
+          "tipoExame": 1
+        }
+      }
+    },
+    {
+      "idChegada": 6,
+      "dados": {
+        "paciente": {
+          "id": 23,
+          "cpf": "11688496912",
+          "nome": "KARLA KIRCHHOFF AGUIAR",
+          "dt_nasc": "2000-08-08",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 33,
+          "dt_criacao": null,
+          "data": "2025-09-10",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 32,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 32,
+          "boletim_ocorrencia": "ddd",
+          "status": "PENDENTE",
+          "obs": "444",
+          "dt_atendimento": null,
+          "id_paciente": 23,
+          "tipoExame": 1
+        }
+      }
+    },
+    {
+      "idChegada": 7,
+      "dados": {
+        "paciente": {
+          "id": 31,
+          "cpf": "11688496912",
+          "nome": "KARLA KIRCHHOFF AGUIAR",
+          "dt_nasc": "2002-08-08",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 41,
+          "dt_criacao": null,
+          "data": "2025-09-15",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 40,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 40,
+          "boletim_ocorrencia": "ddd",
+          "status": "PENDENTE",
+          "obs": "eeee",
+          "dt_atendimento": null,
+          "id_paciente": 31,
+          "tipoExame": 2
+        }
+      }
+    },
+    {
+      "idChegada": 8,
+      "dados": {
+        "paciente": {
+          "id": 54,
+          "cpf": "11688496912",
+          "nome": "KARLA FF AGUIAR",
+          "dt_nasc": "2000-05-04",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 64,
+          "dt_criacao": null,
+          "data": "2025-10-08",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 63,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 63,
+          "boletim_ocorrencia": "dddddddddd",
+          "status": "PENDENTE",
+          "obs": "gggg",
+          "dt_atendimento": null,
+          "id_paciente": 54,
+          "tipoExame": 2
+        }
+      }
+    },
+    {
+      "idChegada": 9,
+      "dados": {
+        "paciente": {
+          "id": 54,
+          "cpf": "11688496912",
+          "nome": "KARLA FF AGUIAR",
+          "dt_nasc": "2000-05-04",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 64,
+          "dt_criacao": null,
+          "data": "2025-10-08",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 63,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 63,
+          "boletim_ocorrencia": "dddddddddd",
+          "status": "PENDENTE",
+          "obs": "gggg",
+          "dt_atendimento": null,
+          "id_paciente": 54,
+          "tipoExame": 2
+        }
+      }
+    },
+    {
+      "idChegada": 10,
+      "dados": {
+        "paciente": {
+          "id": 54,
+          "cpf": "11688496912",
+          "nome": "KARLA FF AGUIAR",
+          "dt_nasc": "2000-05-04",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 64,
+          "dt_criacao": null,
+          "data": "2025-10-08",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 63,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 63,
+          "boletim_ocorrencia": "dddddddddd",
+          "status": "PENDENTE",
+          "obs": "gggg",
+          "dt_atendimento": null,
+          "id_paciente": 54,
+          "tipoExame": 2
+        }
+      }
+    },
+    {
+      "idChegada": 11,
+      "dados": {
+        "paciente": {
+          "id": 54,
+          "cpf": "11688496912",
+          "nome": "KARLA FF AGUIAR",
+          "dt_nasc": "2000-05-04",
+          "genero": "Feminino",
+          "endereco": "Rua Evaristo Logoth Do Nascimento",
+          "telefone": "5555555555555",
+          "observacao": ""
+        },
+        "agendamento": {
+          "id": 64,
+          "dt_criacao": null,
+          "data": "2025-10-08",
+          "hora": "08:08",
+          "id_atendente": 1,
+          "id_exame": 63,
+          "id_unidade": 1
+        },
+        "exame": {
+          "id": 63,
+          "boletim_ocorrencia": "dddddddddd",
+          "status": "PENDENTE",
+          "obs": "gggg",
+          "dt_atendimento": null,
+          "id_paciente": 54,
+          "tipoExame": 2
+        }
+      }
+    }
+  ]
+}
